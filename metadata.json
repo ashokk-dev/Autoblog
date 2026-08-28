@@ -1,0 +1,6 @@
+{
+  "name": "AutoBlog Engine",
+  "description": "A personal automation tool for bloggers to generate, optimize, and share content.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
